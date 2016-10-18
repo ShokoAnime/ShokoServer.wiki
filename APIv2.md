@@ -78,10 +78,12 @@ _If db status is 1 then **FirstRun** is set as **False**, this call act as safe_
 * Post /api/upnp/delete
 
 **3. Settings**
-* Post /api/port/set
-* Get /api/port/get
-* Post /api/imagepath/set
-* Get /api/imagepath/get
+* Post /api/config/port/set
+* Get /api/config/port/get
+* Post /api/config/imagepath/set
+* Get /api/config/imagepath/get
+* Get /api/config/export
+* Post /api/config/import
   
 **4. AniDB**
 * Post /api/anidb/set
